@@ -1,0 +1,6 @@
+Food,500
+Clothes,750
+Shopping,2000
+Food,500
+Clothes,1200
+Shopping,2000
